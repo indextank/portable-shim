@@ -1,0 +1,19 @@
+LIBRARY version
+EXPORTS
+    GetFileVersionInfoA=Shim_GetFileVersionInfoA @1
+    GetFileVersionInfoByHandle=Shim_GetFileVersionInfoByHandle @2
+    GetFileVersionInfoExA=Shim_GetFileVersionInfoExA @3
+    GetFileVersionInfoExW=Shim_GetFileVersionInfoExW @4
+    GetFileVersionInfoSizeA=Shim_GetFileVersionInfoSizeA @5
+    GetFileVersionInfoSizeExA=Shim_GetFileVersionInfoSizeExA @6
+    GetFileVersionInfoSizeExW=Shim_GetFileVersionInfoSizeExW @7
+    GetFileVersionInfoSizeW=Shim_GetFileVersionInfoSizeW @8
+    GetFileVersionInfoW=Shim_GetFileVersionInfoW @9
+    VerFindFileA=Shim_VerFindFileA @10
+    VerFindFileW=Shim_VerFindFileW @11
+    VerInstallFileA=Shim_VerInstallFileA @12
+    VerInstallFileW=Shim_VerInstallFileW @13
+    VerLanguageNameA=Shim_VerLanguageNameA @14
+    VerLanguageNameW=Shim_VerLanguageNameW @15
+    VerQueryValueA=Shim_VerQueryValueA @16
+    VerQueryValueW=Shim_VerQueryValueW @17

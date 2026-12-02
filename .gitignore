@@ -1,0 +1,16 @@
+# Build products (MSVC objects and the test programs built to build\)
+build/
+
+# Sandbox directories created by tests\run-tests.ps1 (hundreds of files, absolute paths)
+tests/sandbox/
+
+# Agent/harness working state that lives inside the project directory
+.mimosa/
+
+# Deployed per-application data and backups (never part of the source tree)
+data/
+portable-shim-backup/
+
+# Windows shell metadata
+Thumbs.db
+Desktop.ini

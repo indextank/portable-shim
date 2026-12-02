@@ -1,0 +1,12 @@
+# Keep every text file byte-identical on every platform: the project is authored
+# with LF line endings and PowerShell/MSVC read LF fine.
+* text=auto eol=lf
+
+# Deployable binaries: never normalise or diff them as text
+*.dll binary
+*.exe binary
+*.ico binary
+*.lib binary
+*.obj binary
+*.exp binary
+*.pdb binary
